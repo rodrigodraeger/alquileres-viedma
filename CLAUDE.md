@@ -12,6 +12,8 @@ Cada vez que se actualiza el mapa se revisan todas las fuentes de cada inmobilia
 
 4. Clasificados de diarios y Facebook Marketplace: entran solo si se publicaron hasta 10 días antes del relevamiento, y quedan en el mapa 10 días más desde la última vez que se los vio. Llevan `"clasificado":true`, `anunciante` (no necesitan ficha en inmobiliarias.json), `fecha` y `ultima_vez`. Si en el relevamiento siguiente siguen publicados, se actualiza `ultima_vez`. Pasado el plazo, la página los esconde sola y armar.js los pasa a `vencido` en alquilados.csv. Marketplace solo se puede listar por ciudad con una sesión de Facebook iniciada.
 
+En el mapa entran avisos publicados desde el 1 de septiembre de 2026. Los posteos fijados más viejos o sin fecha de publicación no se cargan (o van con `"excluir":true`), aunque sirvan de prueba de que la inmobiliaria alquila.
+
 Solo entra una inmobiliaria a `inmobiliarias.json` si tiene al menos un alquiler de vivienda probado con una URL (`prueba`). Si un aviso aparece en varias fuentes, va una sola fila; si dos inmobiliarias publican la misma unidad, la segunda va en `DUPLICADOS` de armar.js.
 
 Sin web propia, un aviso con más de dos meses desde la publicación o desde `visto` lleva la etiqueta "Sospecha de alquilado" pero sigue en el mapa.

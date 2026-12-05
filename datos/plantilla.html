@@ -339,7 +339,7 @@ function dibujarComparacion() {
 function dibujarInmobiliarias() {
   const enlace = (url, txt) => url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${txt}</a>` : '';
   $('#inmobiliarias').innerHTML = `<h2>Inmobiliarias relevadas (${INMOBILIARIAS.length})</h2>
-    <p>Cada una tenía al menos un alquiler de vivienda publicado en Viedma o Carmen de Patagones el día del relevamiento. La cantidad cuenta los avisos de monoambiente, 1 y 2 dormitorios cargados en el mapa; las que figuran con 0 solo tenían publicados alquileres más grandes o anteriores a septiembre.</p>
+    <p>Cada una tenía al menos un alquiler de vivienda publicado en Viedma o Carmen de Patagones el día del relevamiento. La cantidad cuenta los avisos de monoambiente, 1 y 2 dormitorios cargados en el mapa; las que figuran con 0 solo tenían publicados alquileres más grandes, anteriores a septiembre o sin fecha de publicación.</p>
     <table><thead><tr><th>Inmobiliaria</th><th>Avisos</th><th>Dónde publica</th></tr></thead><tbody>
     ${INMOBILIARIAS.map(i => `<tr><td>${esc(i.nombre)}${i.telefono ? `<br><small>${esc(i.telefono)}</small>` : ''}${i.direccion_local ? `<br><small>${esc(i.direccion_local)}</small>` : ''}</td><td>${i.disponibles}${i.avisos > i.disponibles ? `<br><small>y ${i.avisos - i.disponibles} ya alquilado${i.avisos - i.disponibles > 1 ? "s" : ""}</small>` : ''}</td>
       <td>${[i.instagram && enlace('https://www.instagram.com/' + i.instagram + '/', 'Instagram'), enlace(i.web, 'Web'), enlace(i.facebook, 'Facebook')].filter(Boolean).join('<br>')}</td></tr>`).join('')}
