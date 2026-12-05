@@ -1,0 +1,200 @@
+{
+ "{\"a\":\"Misiones Salesianas 519\"}": {
+  "lat": -40.8220006,
+  "lon": -62.9738696,
+  "tipo": "place",
+  "nombre": "519, Misiones Salesianas, Don Bosco, Viedma, Municipio de Viedma, Departamento Adolfo Alsina, Río Negro, R8500, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Conrado Villegas 228, Carmen de Patagones\"}": null,
+ "{\"x\":[\"Alsina\",\"Dorrego\"]}": {
+  "lat": -40.8029402,
+  "lon": -62.9955327,
+  "tipo": "esquina",
+  "nombre": "Alsina y Dorrego",
+  "precision": "esquina"
+ },
+ "{\"a\":\"El Colono 367\"}": {
+  "lat": -40.8006531,
+  "lon": -63.0000234,
+  "tipo": "place",
+  "nombre": "367, El Colono, Belgrano, Manuel Belgrano, Viedma, Municipio de Viedma, Departamento Adolfo Alsina, Río Negro, B8504BUF, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Caseros 1200\"}": {
+  "lat": -40.8117974,
+  "lon": -63.0041063,
+  "tipo": "secondary",
+  "nombre": "Avenida Caseros, Almirante Brown, Viedma, Municipio de Viedma, Departamento Adolfo Alsina, Río Negro, 8500, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Biedma 300\"}": {
+  "lat": -40.8122216,
+  "lon": -63.0047061,
+  "tipo": "place",
+  "nombre": "300, José Juan Biedma, Almirante Brown, Viedma, Municipio de Viedma, Departamento Adolfo Alsina, Río Negro, 8500, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Raúl Alfonsín 1130\"}": {
+  "lat": -40.7996423,
+  "lon": -63.001484,
+  "tipo": "building",
+  "nombre": "Terrazas al Río, 1130, Avenida Raúl Alfonsín, Belgrano, Manuel Belgrano, Viedma, Municipio de Viedma, Departamento Adolfo Alsina, Río Negro, 8500, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Sarmiento 663\"}": {
+  "lat": -40.8030582,
+  "lon": -62.9939382,
+  "tipo": "place",
+  "nombre": "663, Sarmiento, Belgrano, Manuel Belgrano, Viedma, Municipio de Viedma, Departamento Adolfo Alsina, Río Negro, 8500, Argentina",
+  "precision": "exacta"
+ },
+ "{\"x\":[\"25 de Mayo\",\"Perito Moreno\"]}": {
+  "lat": -40.8056829,
+  "lon": -62.9905373,
+  "tipo": "esquina",
+  "nombre": "25 de Mayo y Perito Moreno",
+  "precision": "esquina"
+ },
+ "{\"x\":[\"Gallardo\",\"Mitre\"]}": {
+  "lat": -40.8112498,
+  "lon": -62.988098,
+  "tipo": "esquina",
+  "nombre": "Gallardo y Mitre",
+  "precision": "esquina"
+ },
+ "{\"a\":\"Tucumán 100\"}": {
+  "lat": -40.811669,
+  "lon": -62.9929528,
+  "tipo": "place",
+  "nombre": "100, Congreso de Tucumán, Mitre, Viedma, Municipio de Viedma, Departamento Adolfo Alsina, Río Negro, 8500, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Serrano 400\"}": {
+  "lat": -40.8049801,
+  "lon": -63.0257632,
+  "tipo": "residential",
+  "nombre": "Pedro Serrano, Empleados de Comercio, Viedma, Municipio de Viedma, Departamento Adolfo Alsina, Río Negro, 8500, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Raúl Alfonsín 2500\"}": {
+  "lat": -40.8029184,
+  "lon": -63.0151507,
+  "tipo": "place",
+  "nombre": "2500, Avenida Raúl Alfonsín, Costanera Norte, Viedma, Municipio de Viedma, Departamento Adolfo Alsina, Río Negro, 8500, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Schieroni 1600\"}": {
+  "lat": -40.8273399,
+  "lon": -62.9851038,
+  "tipo": "place",
+  "nombre": "1600, Schieroni, Santa Clara, Viedma, Municipio de Viedma, Departamento Adolfo Alsina, Río Negro, 8500, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Raúl Alfonsín 900\"}": {
+  "lat": -40.802722,
+  "lon": -63.0162379,
+  "tipo": "secondary",
+  "nombre": "Avenida Raúl Alfonsín, Costanera Norte, Viedma, Municipio de Viedma, Departamento Adolfo Alsina, Río Negro, 8500, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Puerto Rico 300\"}": {
+  "lat": -40.8144497,
+  "lon": -63.014163,
+  "tipo": "residential",
+  "nombre": "Puerto Rico, Parque Independencia, Viedma, Municipio de Viedma, Departamento Adolfo Alsina, Río Negro, 8500, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Alpataco 420\"}": {
+  "lat": -40.8204432,
+  "lon": -62.9745277,
+  "tipo": "place",
+  "nombre": "420, Alpataco, Don Bosco, Viedma, Municipio de Viedma, Departamento Adolfo Alsina, Río Negro, R8500, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Los Ceibos 971\"}": {
+  "lat": -40.814009,
+  "lon": -63.0281503,
+  "tipo": "track",
+  "nombre": "Los Ceibos, Jardín, Viedma, Municipio de Viedma, Departamento Adolfo Alsina, Río Negro, 8500, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Raúl Alfonsín 2566\"}": {
+  "lat": -40.8028554,
+  "lon": -63.0166916,
+  "tipo": "place",
+  "nombre": "2566, Avenida Raúl Alfonsín, Costanera Norte, Viedma, Municipio de Viedma, Departamento Adolfo Alsina, Río Negro, 8500, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Alpataco 603\"}": {
+  "lat": -40.8220107,
+  "lon": -62.9724915,
+  "tipo": "place",
+  "nombre": "603, Alpataco, Don Bosco, Viedma, Municipio de Viedma, Departamento Adolfo Alsina, Río Negro, 8500, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Colón 600\"}": {
+  "lat": -40.8108047,
+  "lon": -62.9935279,
+  "tipo": "place",
+  "nombre": "600, Colón, Mitre, Viedma, Municipio de Viedma, Departamento Adolfo Alsina, Río Negro, 8500, Argentina",
+  "precision": "exacta"
+ },
+ "{\"x\":[\"25 de Mayo\",\"Pueyrredón\"]}": {
+  "lat": -40.8097342,
+  "lon": -62.9994637,
+  "tipo": "esquina",
+  "nombre": "25 de Mayo y Pueyrredón",
+  "precision": "esquina"
+ },
+ "{\"p\":\"Procrear, Carmen de Patagones\"}": {
+  "lat": -40.7836769,
+  "lon": -62.9887501,
+  "tipo": "suburb",
+  "nombre": "Procrear, Carmen de Patagones, Cuartel I, Partido de Patagones, Buenos Aires, Argentina",
+  "precision": "barrio"
+ },
+ "{\"a\":\"Periodistas Argentinos 381\"}": {
+  "lat": -40.8095939,
+  "lon": -63.0009398,
+  "tipo": "office",
+  "nombre": "Estudio Jurídico Merlotti, 381, Periodistas Argentinos, Belgrano, Manuel Belgrano, Viedma, Municipio de Viedma, Departamento Adolfo Alsina, Río Negro, 8500, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Tucumán 240\"}": {
+  "lat": -40.8132939,
+  "lon": -62.9913414,
+  "tipo": "building",
+  "nombre": "Departamentos Tucumán 240, 240, Congreso de Tucumán, Mitre, Viedma, Municipio de Viedma, Departamento Adolfo Alsina, Río Negro, R8500, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Alicia Moreau de Justo 576\"}": {
+  "lat": -40.8038274,
+  "lon": -63.0218055,
+  "tipo": "place",
+  "nombre": "576, Alicia Moreau de Justo, Costanera Norte, Viedma, Municipio de Viedma, Departamento Adolfo Alsina, Río Negro, 8500, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Del Tala 1455\"}": {
+  "lat": -40.8153909,
+  "lon": -63.0225132,
+  "tipo": "place",
+  "nombre": "1455, Del Tala, Jardín, Viedma, Municipio de Viedma, Departamento Adolfo Alsina, Río Negro, 8500, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Diaguita 1772\"}": null,
+ "{\"a\":\"San Juan 387, Carmen de Patagones\"}": {
+  "lat": -40.8024986,
+  "lon": -62.9740406,
+  "tipo": "place",
+  "nombre": "387, San Juan, Pueblo Nuevo, Carmen de Patagones, Cuartel I, Partido de Patagones, Buenos Aires, 8504, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Coirón 104\"}": {
+  "lat": -40.822221,
+  "lon": -62.9726272,
+  "tipo": "place",
+  "nombre": "104, Coirón, Don Bosco, Viedma, Municipio de Viedma, Departamento Adolfo Alsina, Río Negro, 8500, Argentina",
+  "precision": "exacta"
+ }
+}
